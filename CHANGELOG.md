@@ -2,6 +2,13 @@
 
 このプロジェクトの変更点です。形式は [Keep a Changelog](https://keepachangelog.com/ja/1.1.0/) に沿っています。
 
+## [0.4.1] - 2026-12-02
+
+### Added
+
+- アプリのアイコン（`assets/icon.png` と `assets/icon.ico`）。窓のタイトルバー・タスクバーと exe のアイコンに使う
+- README の先頭に見出しの絵（`docs/hero.png`）
+
 ## [0.4.0] - 2026-10-29
 
 ### Added

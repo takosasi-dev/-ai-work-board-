@@ -21,7 +21,7 @@ jobs:
       - name: Build exe with PyInstaller
         run: |
           pip install pyinstaller
-          pyinstaller --onefile --windowed --name AIWorkBoard ai_work_board.py
+          pyinstaller --onefile --windowed --name AIWorkBoard --icon assets/icon.ico --add-data "assets/icon.png;assets" ai_work_board.py
       - name: Zip the skill (folder inside the zip, / separators)
         run: python -c "import zipfile; z = zipfile.ZipFile('dist/ai-work-board-skill.zip', 'w', zipfile.ZIP_DEFLATED); z.write('skills/ai-work-board/SKILL.md', 'ai-work-board/SKILL.md'); z.close()"
       - name: Publish to Release (tag = VERSION in ai_work_board.py)

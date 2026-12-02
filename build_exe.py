@@ -16,6 +16,8 @@ def main():
         sys.executable, "-m", "PyInstaller",
         "--onefile", "--windowed",
         "--name", "AIWorkBoard",
+        "--icon", "assets/icon.ico",
+        "--add-data", "assets/icon.png;assets",
         "ai_work_board.py",
     ]
     print(" ".join(cmd))

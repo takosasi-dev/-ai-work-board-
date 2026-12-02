@@ -1,5 +1,7 @@
 # AI Work Board（AI作業進捗ボード）
 
+![AI Work Board。脚で立てた作業ボードに、色分けした 3 本のレーンと、進み具合の棒が付いた札](docs/hero.png)
+
 各AI（Claude / Muse / Gemini）との作業がどのくらい進んでいるか、
 このAIにはこんな作業をお願いしたいかを、1枚の画面で見て・書けるツールです。
 データはすべて手元のPCに保存します。アカウント登録なし・同期なしです。
@@ -142,7 +144,7 @@ exe を作る場合（Windows）:
 
 ```text
 pip install pyinstaller
-pyinstaller --onefile --windowed --name AIWorkBoard ai_work_board.py
+pyinstaller --onefile --windowed --name AIWorkBoard --icon assets/icon.ico --add-data "assets/icon.png;assets" ai_work_board.py
 ```
 
 参考にした既存の作り: 1枚の画面でCLIと同じ操作ができる形、

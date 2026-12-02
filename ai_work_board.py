@@ -25,7 +25,7 @@ import tempfile
 import uuid
 from datetime import datetime, timezone
 
-VERSION = "0.4.0"
+VERSION = "0.4.1"
 DEFAULT_AIS = ["Claude", "Muse", "Gemini"]
 STATUSES = ["todo", "in_progress", "waiting", "blocked", "done"]
 STATUS_LABEL = {
@@ -555,6 +555,12 @@ def run_gui():
 
     root = tk.Tk()
     root.title("AI Work Board")
+    try:  # 窓のアイコン(exe では同梱の assets/icon.png)。読めなくても起動は止めない
+        base = getattr(sys, "_MEIPASS", os.path.dirname(os.path.abspath(__file__)))
+        root._icon = tk.PhotoImage(file=os.path.join(base, "assets", "icon.png"))
+        root.iconphoto(True, root._icon)
+    except Exception:
+        pass
     scale = root.winfo_fpixels("1i") / 96
 
     def px(n):
